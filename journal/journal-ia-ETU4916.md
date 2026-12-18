@@ -4,8 +4,8 @@
 > L'IA est autorisée **à condition d'être déclarée ici**. Un usage non déclaré est sanctionné par une note négative.
 > Aucun usage d'IA ? Écrivez « Aucun usage d'IA » dans la section ci-dessous et gardez le fichier.
 
-- **Nom et prénom** : HERIMANANTSOA Nandrianina Ranto
-- **Numéro d'étudiant** : ETU004893
+- **Nom et prénom** : Raparimanana Herilanja Marino
+- **Numéro d'étudiant** : ETU4916
 
 ## Usages de l'IA
 
