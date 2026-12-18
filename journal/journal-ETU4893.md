@@ -2,11 +2,12 @@
 
 > Copiez ce fichier dans `journal/` sous le nom `journal-ETU<numéro>.md` (avec votre numéro d'étudiant), puis remplissez-le au fil du travail.
 
-- **Nom et prénom** : 
-- **Numéro d'étudiant** : ETU
-- **Rôle dans le binôme** : A ou B
-- **Dépôt** : 
-- **Binôme** : 
+- **Nom et prénom** : Herimanantsoa Nandrianina Ranto
+- **Numéro d'étudiant** : ETU4893
+- **Rôle dans le binôme** : A
+- **Dépôt** : https://github.com/nandrianina-tech/cantine-s3-Ranto-Marino.git
+
+- **Binôme** : Raparimanana Herilanja Marino (ETU4916)
 
 ## Journal des tâches
 
@@ -14,9 +15,13 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
+| 2026-12-18|créer le dépôt, pousser | 50666f7 | rien | x |
+| 2026-12-18| | | | |
+| 2026-12-18| | | | |
+| 2026-12-18| | | | |
+| 2026-12-18| | | | |
+| 2026-12-18| | | | |
+| 2026-12-18| | | | |
 
 ## Difficultés rencontrées
 
