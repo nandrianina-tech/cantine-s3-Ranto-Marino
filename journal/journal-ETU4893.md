@@ -16,7 +16,7 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18|créer le dépôt, pousser | 50666f7 | rien | x |
-| 2026-12-18| | | | |
+2026-12-18 13:30–13:45 | T1 : création de la route `POST /reserver` dans `public/index.php`, récupération des données du formulaire et préparation de l'enregistrement | 87a4bf9 | N1-09, N1-17 | Relu par Marino : vérifier la récupération des données et le fonctionnement de la route. |
 | 2026-12-18| | | | |
 | 2026-12-18| | | | |
 | 2026-12-18| | | | |
