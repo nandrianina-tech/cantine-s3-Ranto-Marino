@@ -88,9 +88,9 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Les contrôles du navigateur facilitent la saisie, mais ils ne garantissent pas que les données reçues par le serveur sont correctes. Un utilisateur peut les contourner ou envoyer directement des données invalides. C'est pourquoi nous effectuons aussi les validations côté serveur dans src/Reservation.php, avant d'enregistrer une réservation.
+2. Cette règle est appliquée dans la méthode disponible() du fichier src/ReglesNiveau1B.php, grâce à la condition SQL statut = 'confirmee'. Ainsi, les réservations annulées ne sont pas comptabilisées dans le total des couverts. Si on oubliait cette condition, la réservation annulée de Mme Hanta serait encore comptée et pourrait faire croire que la capacité maximale est atteinte. Une nouvelle réservation pourrait alors être refusée à tort.
+3. Un ordre fixe permet d'obtenir un résultat prévisible et d'afficher en priorité la première erreur rencontrée. Par exemple, si un utilisateur saisit un nom vide et une date de début invalide, R1 est vérifiée avant R2. Le message affiché sera donc celui de R1 : « Nom du client invalide ». Les autres règles ne sont vérifiées que si les précédentes sont respectées.
 
 ### Niveau 2
 

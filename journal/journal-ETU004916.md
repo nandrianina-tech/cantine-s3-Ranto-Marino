@@ -12,16 +12,21 @@
 
 Une ligne par tâche (ou par correction importante).
 
+# Journal des tâches — Marino (B)
+
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
+| 2026-12-18 14:10–14:25 | T3 : création de `src/ReglesNiveau1B.php` et implémentation de R3 (vérification du délai minimal de réservation) | 8052b0b | N1-15 à N1-17 | Relu par Ranto : vérifier le calcul du délai entre la date du jour et le début de la réservation. |
+| 2026-12-18 14:25–14:35 | T3 : implémentation de R4 (vérification de la capacité disponible par jour) dans `src/ReglesNiveau1B.php` | 8052b0b | N1-18 à N1-24 | Relu par Ranto : vérifier le cumul des couverts et l'exclusion des réservations annulées. |
+| 2026-12-18 14:35–14:55 | T4 : intégration de mes méthodes R3 et R4 dans la classe `Reservation.php` de Ranto et tests des règles R1 et R2 | 8052b0b | N1-01 à N1-14 | Relecture croisée avec Ranto : vérifier que les validations fonctionnent correctement. |
+| 2026-12-18 14:55–15:00 | Vérification finale du niveau 1 et participation à la création de l'étiquette Git `niveau-1` | 8052b0b | N1-01 à N1-24 | Validation commune avec Ranto. |
 
 ## Difficultés rencontrées
 
-(Un problème, la cause trouvée, la solution.)
+- Difficulté à calculer correctement le délai entre deux dates.
+- La vérification de disponibilité devait prendre en compte chaque jour de la réservation et ne pas compter les réservations annulées.
+- Solution : utiliser `DateTime` pour parcourir les jours et une requête SQL avec `SUM(couverts)` et la condition `statut = 'confirmee'`.
 
 ## Apprentissages
 
-(Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
+J'ai compris comment manipuler les dates en PHP avec `DateTime` et comment calculer un écart entre deux dates. J'ai également appris à utiliser une requête SQL avec `SUM()` pour calculer le nombre total de couverts réservés chaque jour. Je dois toujours exclure les réservations annulées lors du calcul de disponibilité.
